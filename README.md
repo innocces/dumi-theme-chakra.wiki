@@ -6,7 +6,7 @@
   <h3 align="center">
   <span>
     <a>English</a> | 
-    <a href="./README.CN.md">Chinese</a>
+    <a href="https://github.com/innocces/dumi-theme-chakra/wiki/README_CN">Chinese</a>
   </span>
   <h3>
 </p>
