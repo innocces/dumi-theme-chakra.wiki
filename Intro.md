@@ -1,13 +1,3 @@
----
-nav:
-  title: Guide
-  order: -1
-group:
-  title: Intro
-  order: -1
-toc: content
----
-
 # What?
 
 A theme for [**dumi2**](https://github.com/umijs/dumi) developed using [**Chakra-UI**](https://github.com/chakra-ui/chakra-ui)
